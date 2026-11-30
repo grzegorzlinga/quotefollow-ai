@@ -30,7 +30,7 @@ QuoteFollow AI automates this process using intelligent email generation and sch
 | Gmail | Automated email delivery |
 
 ## Workflow Architecture
-
+![QuoteFollow AI Architecture](quotefollow-ai-architecture.png)
 1. Search for pending quotations in Google Sheets.
 2. Verify follow-up dates and previous reminders.
 3. Prepare the current execution date.
